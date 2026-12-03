@@ -13,9 +13,9 @@ class Example2 {
 
                 num = num * 2;
 
-                System.out.println("The value of num * 2 is ");
+                System.out.print("The value of num * 2 is ");
 
-                System.out.print(num);
+                System.out.println(num);
         }
 }
 
