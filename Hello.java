@@ -6,8 +6,11 @@ public class Hello
    }
 }
 
-Testing
+Compilation process:
+[GAINWELL\gpinedo@oktstlbatch java]$ javac Hello.java    <----This is used to compile the program
 
-[GAINWELL\gpinedo@oktstlbatch java]$ java Hello
+Testing:
+
+[GAINWELL\gpinedo@oktstlbatch java]$ java Hello     <-----This is used to execute the program
 Hello World
 [GAINWELL\gpinedo@oktstlbatch java]$
