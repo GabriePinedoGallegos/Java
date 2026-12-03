@@ -10,9 +10,10 @@ class Example {
         }
 }
 
-
+/*
 Testing:
 
 [GAINWELL\gpinedo@oktstlbatch java]$ java Example
 This is a simple Java program.
 [GAINWELL\gpinedo@oktstlbatch java]$
+*/
