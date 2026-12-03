@@ -21,12 +21,9 @@ class Example2 {
 
 /*
 Testing
-
 [GAINWELL\gpinedo@oktstlbatch java]$ java Example2
 This is num: 100
-The value of num * 2 is
-200
+The value of num * 2 is 200
 [GAINWELL\gpinedo@oktstlbatch java]$
-
 */
 */
